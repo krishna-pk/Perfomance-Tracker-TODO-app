@@ -8,5 +8,3 @@ const defaultApiUrl = isLocalDevelopment
     : "https://perfomance-tracker-todo-app-backend.onrender.com/api";
 
 window.TODO_API_URL = window.TODO_API_URL || defaultApiUrl;
-
-localStorage.removeItem("token");

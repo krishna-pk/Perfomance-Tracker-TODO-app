@@ -5,10 +5,11 @@ const jwt = require("jsonwebtoken");
 const cookieOptions = () => ({
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
-    sameSite: (process.env.COOKIE_SAME_SITE || "lax").toLowerCase(),
+    sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
     path: "/",
     maxAge: 24 * 60 * 60 * 1000
 });
+
 
 const register = async (req, res) => {
     try {
