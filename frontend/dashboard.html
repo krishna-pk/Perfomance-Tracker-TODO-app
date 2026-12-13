@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - Todo App</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="shortcut icon" href="./Icons/to-do-list.png" type="image/x-icon">
+</head>
+
+<body>
+<button id="backbtn" onclick="window.location.href='index.html'">
+    Add Todos 
+</button>
+<button id="logout-btn" type="button" aria-label="Log out">
+    <img src="./Icons/logout.png" alt="">
+    
+</button>
+
+    <h1>PRODUCTIVITY DASHBOARD</h1>
+
+    <div class="dashboard">
+
+        <!-- SUMMARY CARDS -->
+
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <p id="total-tasks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed</h3>
+            <p id="completed-tasks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Incomplete</h3>
+            <p id="incomplete-tasks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completion Rate</h3>
+            <p id="completion-rate">0%</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Productivity Score</h3>
+            <p id="productivity-score">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Current Streak</h3>
+            <p id="current-streak">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Longest Streak 🔥</h3>
+            <p id="longest-streak">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Overdue Tasks</h3>
+            <p id="overdue-tasks">0</p>
+        </div>
+
+        
+
+
+        <!-- PRODUCTIVITY DAYS -->
+
+        <div class="info-card">
+
+            <h2>Most Productive Day This Week</h2>
+
+            <p id="most-productive-day">
+                -
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h2>Least Productive Day This Week</h2>
+
+            <p id="least-productive-day">
+                -
+            </p>
+
+        </div>
+
+
+        <!-- WEEKLY BREAKDOWN -->
+
+        <div class="chart-container">
+
+            <h2>Weekly Task Breakdown</h2>
+
+            <canvas id="weekly-chart"></canvas>
+
+        </div>
+
+
+        <!-- PRIORITY PERFORMANCE -->
+
+        <div class="chart-container">
+
+            <h2>Priority Performance</h2>
+
+            <canvas id="priority-chart"></canvas>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="./config.js"></script>
+    <script src="./dashboard.js"></script>
+
+</body>
+
+</html>

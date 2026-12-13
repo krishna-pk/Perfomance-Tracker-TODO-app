@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/register.css">
+        <link rel="shortcut icon" href="./Icons/to-do-list.png" type="image/x-icon">
+
+    <title>Register</title>
+  </head>
+  <body>
+     <h1>REGISTER</h1>
+    <div class="form-container">
+      <form  id="register-form">
+        <input type="text" id="name" placeholder="Enter your name" required />
+        <input type="email" id="email" placeholder="Enter your email" required />
+        <input type="password" id="password" placeholder="Enter your password" required />
+
+        <button type="submit" id="reg-btn">Register</button>
+      <p id="reg">Already have an account?
+    <a href="login.html">Login</a>
+</p>
+                <p id="message"></p>
+      </form>
+    </div>
+    <script src="./config.js"></script>
+    <script src="./auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="./Icons/to-do-list.png" />
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <button id="dashborad-btn" onclick="window.location.href='dashboard.html'">
+Dashboard
+</button>
+    <button id="logout-btn" type="button" aria-label="Log out">
+      <img src="./Icons/logout.png" alt="">
+    </button>
+    <h1>TODO APP</h1>
+    <div class="wrapper">
+
+      <form>
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Write anything and hit enter to add"
+          autocomplete="off"
+        />
+        <select id="priority-input">
+          <option value="LOW">LOW</option>
+          <option value="MEDIUM" selected>MEDIUM</option>
+          <option value="HIGH">HIGH</option>
+        </select>
+        <button id="add-button">ADD</button>
+      </form>
+      <ul id="todo-list"></ul>
+    </div>
+  </body>
+</html>
