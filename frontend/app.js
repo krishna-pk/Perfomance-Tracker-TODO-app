@@ -116,9 +116,6 @@ function updateTodoList(todos) {
   });
 }
 
-// ===============================
-// CREATE TODO ELEMENT
-// ===============================
 
 function createTodoItem(todo) {
   const todoLI = document.createElement("li");
